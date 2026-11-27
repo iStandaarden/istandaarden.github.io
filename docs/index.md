@@ -67,9 +67,9 @@ Deze pagina verwijst naar de documentatie van een  aantal onderdelen.
 
     ---
 
-    In het Informatiemodel iStandaarden liggen de specificaties voor alle iStandaarden vast. Het model biedt een totaaloverzicht van lopende releases van iWlz, iWmo, iJw, iEb en iPgb. Ook ziet u welke releases in ontwikkeling zijn.
+    In het Informatiemodel iStandaarden liggen de specificaties voor de registers vast. Het model biedt een totaaloverzicht van de lopende releases en van de releases die in ontwikkeling zijn.
 
-    U vindt er ook de informatiemodelen van de registers.
+Het Informatiemodel iStandaarden bevat ook de specificaties voor de berichtenstandaarden iWlz, iWmo, iJw, iEb en iPgb.
 
     [lees verder](https://informatiemodel.istandaarden.nl/) 
 

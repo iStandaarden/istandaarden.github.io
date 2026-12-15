@@ -41,6 +41,20 @@ Deze pagina verwijst naar de documentatie van een  aantal onderdelen.
 
     [:octicons-arrow-up-right-24: lees verder](https://istandaarden.github.io/implementatiehandleiding-netwerkmodel/)
 
+-   :material-test-tube:{ .lg .middle } __iWlz-sandbox netwerkmodel__
+
+    ---
+
+    Deze sandbox bootst het iWlz-netwerkmodel na op je eigen omgeving: de drie registers (Indicatieregister, Bemiddelingsregister, Leveringsregister), de gedeelde voorzieningen (adresboek, autorisatieserver, PEP/PDP) een zorgaanbieder-portaal en het developer-portaal, waarin je ook zelf het CIZ of een zorgkantoor speelt.
+
+    Alles is fictief: geen echte cliënten, geen verbinding met het echte netwerk.
+
+    - Je kan een indruk krijgen van hoe het netwerk werkt.
+
+    - Je kan als softwareleverancier van een zorgaanbieder simuleren hoe jouw software in het netwerkmodel werkt.
+
+    [:octicons-arrow-up-right-24: lees verder](https://istandaarden.github.io/iWlz-sandbox-netwerkmodel-pub/)
+
 </div>
 
 ## Meer informatie

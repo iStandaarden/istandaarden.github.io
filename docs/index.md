@@ -14,7 +14,7 @@ Met de invoering van het iWlz netwerkmodel beogen partijen in de langdurige zorg
 Deze pagina verwijst naar de documentatie van een  aantal onderdelen.
 
 
-<div class="grid cards" markdown>
+<div class="grid cards grid-2" markdown>
 
 -   :material-file-sign:{ .lg .middle } __Afsprakenstelsel iWlz__
 
@@ -28,7 +28,7 @@ Deze pagina verwijst naar de documentatie van een  aantal onderdelen.
 
     ---
 
-    De toegang tot de gegevens in het netwerkmodel verloopt GraphQL. Hiervoor zijn per register GraphQL specificaties opgesteld. De documentatie bij deze technische specificaties en notificaties is te vinden op de Documentatie Koppelvlakspecificaties site.
+    De toegang tot de gegevens in het netwerkmodel verloopt via GraphQL. Hiervoor zijn per register GraphQL specificaties opgesteld. De documentatie bij deze technische specificaties en notificaties is te vinden op de Documentatie Koppelvlakspecificaties site.
 
     [:octicons-arrow-up-right-24: lees verder](https://istandaarden.github.io/koppelvlakspecificatie-netwerkmodel/)
 
@@ -40,6 +40,20 @@ Deze pagina verwijst naar de documentatie van een  aantal onderdelen.
     Op dit moment is er de handleiding voor softwareleveranciers en voor zorgaanbieders die zelf software bouwen en beheren.
 
     [:octicons-arrow-up-right-24: lees verder](https://istandaarden.github.io/implementatiehandleiding-netwerkmodel/)
+
+-   :material-test-tube:{ .lg .middle } __iWlz-sandbox netwerkmodel__
+
+    ---
+
+    Deze sandbox bootst het iWlz-netwerkmodel na op je eigen omgeving: de drie registers (Indicatieregister, Bemiddelingsregister, Leveringsregister), de gedeelde voorzieningen (adresboek, autorisatieserver, PEP/PDP), een zorgaanbieder-portaal en het developer-portaal, waarin je ook zelf het CIZ of een zorgkantoor speelt.
+
+    Alles is fictief: geen echte cliënten, geen verbinding met het echte netwerk.
+
+    - Je kan een indruk krijgen van hoe het netwerk werkt.
+
+    - Je kan als softwareleverancier van een zorgaanbieder simuleren hoe jouw software in het netwerkmodel werkt.
+
+    [:octicons-arrow-up-right-24: lees verder](https://istandaarden.github.io/iWlz-sandbox-netwerkmodel-pub/)
 
 </div>
 

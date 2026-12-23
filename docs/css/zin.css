@@ -118,3 +118,10 @@ a[href^="http"]:not([href*="istandaarden.github.io" i], [href*="127.0.0.1:8000" 
 .md-copyright {
   font-size: 0.65rem !important;
 }
+
+/* Tegels in twee kolommen; op smalle schermen geldt de standaardindeling van Material */
+@media screen and (min-width: 45em) {
+  .md-typeset .grid.grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
